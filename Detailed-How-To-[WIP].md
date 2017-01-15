@@ -41,7 +41,9 @@ grep TFTP_OPTIONS /etc/default/tftpd-hpa
 TFTP_OPTIONS="--secure --create"
 ```
 
-This `--create` allows new files to be created. Unlocker is uploading backup of ART partition to TFTP server and if it's not possible then it will fail and the unlocking process will faill with blinking red LED.
+This `--create` option is very importan, as it allows new files to be created. Unlocker is uploading backup of ART partition to TFTP server and if it's not possible then it will fail and the unlocking process will fail with blinking red LED.
+
+Please note, that it's recommended to use `tftpd-hpa` as tftp server, because the basic `tftpd` package based on `netkit-tftp` doesn't work properly and the backup uploading process of the ART partition will timeout and never finish.
 
 #### 6. Compile the unlocker files
 ```
