@@ -3,7 +3,8 @@
 ## U-Boot
 
 ### U-Boot `US Version`
-#### Boot log
+
+#### U-Boot boot log `US Version`
 
 ```
 U-Boot 1.1.4 (Mar  2 2016 - 08:57:55)
@@ -62,11 +63,11 @@ Hit any key to stop autoboot:  0
 U-boot shell is disabled for this device
 ```
 
-#### Environment
+#### U-Boot environment variables `US Version`
 
 ### U-Boot `International Version`
 
-#### Boot log
+#### U-Boot boot log `International Version`
 ```
 U-Boot 1.1.4 (Dec  9 2014 - 11:41:56)
 
@@ -122,7 +123,8 @@ Hit any key to stop autoboot:  0
 ath>
 ```
 
-#### Environment
+#### U-Boot environment variables `International Version`
+
 ```
 ath> print
 bootargs=console=ttyS0,115200 rootfstype=squashfs,jffs2 init=/etc/preinit board=MR1750
@@ -159,8 +161,70 @@ ethaddr=ac:86:74:58:47:e0
 Environment size: 1526/65532 bytes
 ```
 
+#### Available U-Boot commands `International version`
+
+```
+ath> ?
+?       - alias for 'help'
+autoscr - run script from memory
+base    - print or set address offset
+bdinfo  - print Board Info structure
+boot    - boot default, i.e., run 'bootcmd'
+bootd   - boot default, i.e., run 'bootcmd'
+bootelf - Boot from an ELF image in memory
+bootm   - boot application image from memory
+bootp   - boot image via network using BootP/TFTP protocol
+bootvx  - Boot vxWorks from an ELF image
+cmp     - memory compare
+coninfo - print console devices and information
+cp      - memory copy
+crc32   - checksum calculation
+datachk - data validation using the MD5 hash
+dhcp    - invoke DHCP client to obtain IP/boot params
+echo    - echo args to console
+elx_check      - check ELX image
+erase   - erase FLASH memory
+ethreg  - Switch/PHY Reg rd/wr  utility
+exit    - exit script
+flashit - batch write data into flash via network using TFTP protocol
+flinfo  - print FLASH memory information
+go      - start application at address 'addr'
+help    - print online help
+iminfo  - print header information for application image
+itest   - return true/false on integer compare
+loop    - infinite loop on address range
+mct   - simple RAM test
+md      - memory display
+mii     - MII utility commands
+mm      - memory modify (auto-incrementing)
+mtest   - simple RAM test
+mw      - memory write (fill)
+nfs     - boot image via network using NFS protocol
+nm      - memory modify (constant address)
+pci     - list and access PCI Configuration Space
+ping    - send ICMP ECHO_REQUEST to network host
+pll cpu-pll dither ddr-pll dither - Set to change CPU & DDR speed
+pll erase
+pll get
+printenv- print environment variables
+progmac - Set ethernet MAC addresses
+progmac2 - Set ethernet MAC addresses
+protect - enable or disable FLASH write protection
+rarpboot- boot image via network using RARP/TFTP protocol
+reset   - Perform RESET of the CPU
+run     - run commands in an environment variable
+saveenv - save environment variables to persistent storage
+setenv  - set environment variables
+sleep   - delay execution for some time
+test    - minimal test like /bin/sh
+tftpboot- boot image via network using TFTP protocol
+version - print monitor version
+```
+
 ## Linux
+
 ### Serial console `International Version`
+
 ```
 BusyBox v1.22.1 (2016-10-28 15:35:06 PDT) built-in shell (ash)
 Enter 'help' for a list of built-in commands.
@@ -177,9 +241,10 @@ Enter 'help' for a list of built-in commands.
  http://www.openwrt.org    http://polarssl.org
  http://www.open-mesh.org
  -------------------------------------------------------------
-root@mr1750-int:/#
 ```
+
 #### /etc/inittab
+
 ```
 ::sysinit:/etc/init.d/rcS S boot
 ::shutdown:/etc/init.d/rcS K shutdown
@@ -187,6 +252,7 @@ root@mr1750-int:/#
 ```
 
 #### /bin/keycheck_ashlogin
+
 ```bash
 #! /bin/sh
 
@@ -199,29 +265,37 @@ fi
 
 exec /bin/ash --login
 ```
-#### /usr/bin/ng_nologin
+
+#### /usr/bin/ng_nologin `International Version`
+
 ```sh
 root@mr1750-int:/# ls -al /usr/bin/ng_nologin
 ls: /usr/bin/ng_nologin: No such file or directory
 ```
 
 ### Serial console `US Version`
+
 ```
 shell disabled..Please press Enter to activate this console.
 ```
 
-#### /usr/bin/ng_nologin
+#### /usr/bin/ng_nologin `US Version`
+
 ```sh
 root@mr1750-us:~# ls -alh /usr/bin/ng_login
 lrwxrwxrwx    1 root     root           7 Jul  5  2016 /usr/bin/ng_login -> /bin/ng
 ```
 
 ### Kernel command line
+
 ```
-console=ttyS0,115200 rootfstype=squashfs,jffs2 init=/etc/preinit board=MR1750 root=31:05 mtdparts=spi0.0:256k(u-boot),64k(u-boot-env),384k(custom),7808k(inactive),1152k(kernel),6656k(rootfs),64k(ART) mem=128M rootfstype=squashfs,jffs2 noinitrd
+console=ttyS0,115200 rootfstype=squashfs,jffs2 init=/etc/preinit board=MR1750 root=31:05
+mtdparts=spi0.0:256k(u-boot),64k(u-boot-env),384k(custom),7808k(inactive),1152k(kernel),6656k(rootfs),64k(ART)
+mem=128M rootfstype=squashfs,jffs2 noinitrd
 ```
 
 ### MTD layout
+
 ```
 dev:    size   erasesize  name
 mtd0: 00040000 00010000 "u-boot"
@@ -235,6 +309,7 @@ mtd7: 00010000 00010000 "ART"
 ```
 
 ### CPU details
+
 ```
 system type             : Qualcomm Atheros QCA9558 ver 1 rev 0
 machine                 : OpenMesh MR1750
@@ -257,6 +332,7 @@ VCEI exceptions         : not available
 ```
 
 ### dmesg
+
 ```
 [    0.000000] Linux version 3.18.8 (fw-builder@fw-builder) (gcc version 4.8.3 (OpenWrt/Linaro GCC 4.8-2014.04 r44654) ) #1 Fri Oct 28 15:39:58 PDT 2016
 [    0.000000] bootconsole [early0] enabled
@@ -581,6 +657,7 @@ DISTRIB_TAINTS='no-all busybox'
 ```
 
 ### Loaded kernel modules
+
 ```
 UDSMARK                 1088 12 
 act_ipt                 2432  0 
