@@ -4,6 +4,64 @@
 
 ### U-Boot `US Version`
 #### Boot log
+
+```
+U-Boot 1.1.4 (Mar  2 2016 - 08:57:55)
+
+MR1750v2 (ar955x) U-boot
+ - Scorpion 1.0DRAM:
+sri
+Scorpion 1.0
+ath_ddr_initial_config(177): (32bit) ddr2 init
+tap = 0x00000003
+Tap (low, high) = (0x4, 0x1f)
+Tap values = (0x11, 0x11, 0x11, 0x11)
+128 MB
+Top of RAM usable for U-Boot at: 88000000
+Reserving 234k for U-Boot at: 87fc4000
+Reserving 192k for malloc() at: 87f94000
+Reserving 44 Bytes for Board Info at: 87f93fd4
+Reserving 36 Bytes for Global Data at: 87f93fb0
+Reserving 128k for boot params() at: 87f73fb0
+Stack Pointer at: 87f73f98
+Now running in RAM - U-Boot at: 87fc4000
+Flash Manuf Id 0xc2, DeviceId0 0x20, DeviceId1 0x18
+flash size 16MB, sector count = 256
+Flash: 16 MB
+*** Warning *** : PCIe WLAN Module not found !!!
+In:    serial
+Out:   serial
+Err:   serial
+Net:   ath_gmac_enet_initialize...
+athrs_sgmii_res_cal: cal value = 0x1
+Fetching MAC Address from 0x87fec7cc
+Fetching MAC Address from 0x87fec7cc
+ath_gmac_enet_initialize: reset mask:c02200
+Scorpion  ----> S17 PHY *
+athrs17_reg_init: complete
+: cfg1 0x80000000 cfg2 0x7114
+eth0: ac:86:74:5b:4b:20
+eth0 up
+athrs17_reg_init_wan done
+Max resets limit reached exiting...
+athr_gmac_sgmii_setup SGMII done
+: cfg1 0x800c0000 cfg2 0x7214
+eth1: 00:02:6f:ff:ff:ff
+eth1 up
+eth0, eth1
+Setting 0x18116290 to 0x58b1a14f
+eth_set_enetaddr(num=0, addr=ac:86:74:5b:4b:20)
+Benson New mac is set
+Setting new HW address on eth0
+New Address is             AC:86:74:5B:4B:20
+eth_set_enetaddr(num=0, addr=ac:86:74:5b:4b:20)
+Benson New mac is set
+Setting new HW address on eth0
+New Address is             AC:86:74:5B:4B:20
+Hit any key to stop autoboot:  0
+U-boot shell is disabled for this device
+```
+
 #### Environment
 
 ### U-Boot `International Version`
@@ -148,6 +206,15 @@ ls: /usr/bin/ng_nologin: No such file or directory
 ```
 
 ### Serial console `US Version`
+```
+shell disabled..Please press Enter to activate this console.
+```
+
+#### /usr/bin/ng_nologin
+```sh
+root@mr1750-us:~# ls -alh /usr/bin/ng_login
+lrwxrwxrwx    1 root     root           7 Jul  5  2016 /usr/bin/ng_login -> /bin/ng
+```
 
 ### Kernel command line
 ```
