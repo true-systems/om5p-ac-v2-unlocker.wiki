@@ -1,4 +1,3 @@
-#  Open Mesh MR1750
 [Open Mesh MR1750](http://www.open-mesh.com/products/access-points/grp-mr1750-ac-cloud-access-point-266.html) is Dual Band 802.11ac access point.
 
 ## U-Boot
