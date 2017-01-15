@@ -3,6 +3,8 @@
 ## U-Boot
 
 ### U-Boot `US Version`
+#### Boot log
+#### Environment
 
 ### U-Boot `International Version`
 
@@ -100,6 +102,52 @@ Environment size: 1526/65532 bytes
 ```
 
 ## Linux
+### Serial console `International Version`
+```
+BusyBox v1.22.1 (2016-10-28 15:35:06 PDT) built-in shell (ash)
+Enter 'help' for a list of built-in commands.
+
+  _______                          ________             __
+ |       |.-----.-----.-----.  _  |        |.-----.----|  |__
+ |   -   ||  _  |  -__|     | |_| |  |  |  ||  -__|__--|     |
+ |_______||   __|_____|__|__|     |__|__|__||_____|____|__|__|
+          |__|  http://www.open-mesh.com ---------------------
+ (c) Open-Mesh, Inc. All rights reserved.
+ firmware-ng: fw-ng-r6.1.2-56ac8b2
+ Powered by these open source projects:
+
+ http://www.openwrt.org    http://polarssl.org
+ http://www.open-mesh.org
+ -------------------------------------------------------------
+root@mr1750-int:/#
+```
+#### /etc/inittab
+```
+::sysinit:/etc/init.d/rcS S boot
+::shutdown:/etc/init.d/rcS K shutdown
+::askconsole:/bin/keycheck_ashlogin
+```
+
+#### /bin/keycheck_ashlogin
+```bash
+#! /bin/sh
+
+if [ -x /usr/bin/ng_login ]; then
+        if ! /usr/bin/ng_login; then
+                echo "shell disabled..."
+                exit 0
+        fi
+fi
+
+exec /bin/ash --login
+```
+#### /usr/bin/ng_nologin
+```sh
+root@mr1750-int:/# ls -al /usr/bin/ng_nologin
+ls: /usr/bin/ng_nologin: No such file or directory
+```
+
+### Serial console `US Version`
 
 ### Kernel command line
 ```
