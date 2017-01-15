@@ -27,11 +27,21 @@ git clone ...
 #### 5. Install & configure TFTP server
 
 Example of setup steps needed on my Ubuntu system:
+
 ```
-apt-get install tftpd
+apt-get install tftpd-hpa
 sudo ip addr add 192.168.100.8/24 dev eth0
 sudo ufw allow proto udp from 192.168.100.9 to 192.168.100.8 port 69
 ```
+
+Then check, that you've `-c` or `--create` parameter in `tftpd-hpa` configuration:
+
+```
+grep TFTP_OPTIONS /etc/default/tftpd-hpa 
+TFTP_OPTIONS="--secure --create"
+```
+
+This `--create` allows new files to be created. Unlocker is uploading backup of ART partition to TFTP server and if it's not possible then it will fail and the unlocking process will faill with blinking red LED.
 
 #### 6. Compile the unlocker files
 ```
