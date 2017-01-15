@@ -1,5 +1,5 @@
 #### 1. Get router LAN IP address and root password
-You need to login into the (Cloudtrax)[https://ct4.cloudtrax.com] web admin interface.
+You need to login into the [Cloudtrax](https://ct4.cloudtrax.com) web admin interface.
 
 Go to `Manage` then `Access Points` submenu, where you should see router MAC address, Mesh and LAN IP addresses.
 
