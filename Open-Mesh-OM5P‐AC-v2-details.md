@@ -1,5 +1,17 @@
 [Open Mesh OM5P-AC](http://www.open-mesh.com/products/access-points/grp-om5p-ac-cloud-access-point.html) is Dual Band 802.11ac access point.
 
+## Hardware
+
+### PCB (top)
+
+![](http://projects.dymacz.pl/om5p-ac-v2_unlocker/img/om5p-ac_v2__pcb-top.jpg)
+
+\* _FLASH chip adapter is not installed by the vendor_
+
+### PCB (bottom)
+
+![](http://projects.dymacz.pl/om5p-ac-v2_unlocker/img/om5p-ac_v2__pcb-bottom.jpg)
+
 ## U-Boot
 
 ### U-Boot boot log
