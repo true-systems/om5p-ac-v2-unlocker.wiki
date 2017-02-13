@@ -7,7 +7,17 @@ This project would like to help you with unlocking of [[Open Mesh OM5P-AC-v2|Ope
 
 ## Unlocking How-To
 
-There's a [[detailed description|Detailed-How-To-(Work-In-Progress)]] of complete unlocking process.
+First of all, you should [backup](https://github.com/true-systems/om5p-ac-v2-unlocker/wiki/Detailed-How-To-%5BWIP%5D#3-backup-router-flash-content) the content of the flash of your router and then try the [[unlocking using SSH|Unlocking-using-SSH-connection]].
+
+If something doesn't work as expected for any reasons, then it would be nice if you can share your findings with us and create [new issue](https://github.com/true-systems/om5p-ac-v2-unlocker/issues/new) so we can find out why it's not working in your case and try to fix it. It's very likely, that someone else is going to have the similar issue.
+
+#### 1. Easy method using SSH for OM5P-AC and MR1750
+
+This unlocking process has been tested on [Open Mesh OM5P-AC-v2](https://github.com/true-systems/om5p-ac-v2-unlocker/wiki/Open-Mesh-OM5P%E2%80%90AC-v2-details) and [MR1750](https://github.com/true-systems/om5p-ac-v2-unlocker/wiki/Open-Mesh-MR1750-details) devices and might work till Open Mesh makes changes in their system to prevent this.
+
+#### 2. Unlocking using U-Boot exploit for OM5P-AC only
+
+Then you should probably move on and read [[detailed description|Detailed-How-To-(Work-In-Progress)]] of complete unlocking process and try it. This process which is using the U-Boot exploit is prepared only for OM5P-AC-v2 device and doesn't work on any other Open Mesh devices, like for example MR1750.
 
 ## Exploit details
 
