@@ -9,7 +9,7 @@ You can read more about the background of this project on [our blog](http://blog
 
 ## Unlocking How-To
 
-First of all, you should [backup](https://github.com/true-systems/om5p-ac-v2-unlocker/wiki/Detailed-How-To-%5BWIP%5D#3-backup-router-flash-content) the content of the flash of your router and then try the [[unlocking using SSH|Unlocking-using-SSH-connection]].
+First of all, you should [backup](https://github.com/true-systems/om5p-ac-v2-unlocker/wiki/Detailed-How-To-%5BWIP%5D#3-backup-router-flash-content) the content of the flash and then try the methods described bellow.
 
 If something doesn't work as expected for any reasons, then it would be nice if you can share your findings with us and create [new issue](https://github.com/true-systems/om5p-ac-v2-unlocker/issues/new) so we can find out why it's not working in your case and try to fix it. It's very likely, that someone else is going to have the similar issue.
 
