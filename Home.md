@@ -5,6 +5,8 @@
 
 This project would like to help you with unlocking of [[Open Mesh OM5P-AC-v2|Open-Mesh-OM5P‐AC-v2-details]] Dual Band 802.11ac access points. This access points are [[locked down|Lock-down-of-Open-Mesh-devices]] intentionally by Open Mesh to [[prevent loading of custom firmware versions|Lock-down-of-Open-Mesh-devices#background]].
 
+You can read more about the background of this project on [our blog](http://blog.true.cz/2017/02/free-your-router-again/).
+
 ## Unlocking How-To
 
 First of all, you should [backup](https://github.com/true-systems/om5p-ac-v2-unlocker/wiki/Detailed-How-To-%5BWIP%5D#3-backup-router-flash-content) the content of the flash of your router and then try the [[unlocking using SSH|Unlocking-using-SSH-connection]].
