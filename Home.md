@@ -19,7 +19,9 @@ This unlocking process has been tested on [Open Mesh OM5P-AC-v2](https://github.
 
 #### 2. Unlocking using U-Boot exploit for OM5P-AC only
 
-Then you should probably move on and read [[detailed description|Detailed-How-To-(Work-In-Progress)]] of complete unlocking process and try it. This process which is using the U-Boot exploit is prepared only for OM5P-AC-v2 device and doesn't work on any other Open Mesh devices, like for example MR1750.
+If previous process didn't worked for you, then you should probably move on and read [[detailed description|Detailed-How-To-(Work-In-Progress)]] of complete unlocking process and try it.
+
+Please note, that this process which is using the U-Boot exploit is prepared only for OM5P-AC-v2 device and doesn't work on any other Open Mesh devices, like for example MR1750.
 
 ## Exploit details
 
