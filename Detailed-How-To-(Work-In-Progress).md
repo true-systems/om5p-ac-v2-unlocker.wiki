@@ -48,9 +48,9 @@ Please note, that it's recommended to use `tftpd-hpa` as tftp server, because th
 #### 6. Compile the unlocker files
 ```
 cd unlocker
-make ci-prepare unlocker
+make ci-prepare om5p-ac-v2-unlocker
 ```
-If everything went fine, you now should've two files `fwupgrade.cfg` and `fwupgrade.cfg.sig` under `output` directory. If something fails during the build, you can run build again with verbose messages `make ci-prepare unlocker V=99`, fix the problem and create a [pull request](https://github.com/true-systems/om5p-ac-v2-unlocker/pulls) :-)
+If everything went fine, you now should've two files `fwupgrade.cfg` and `fwupgrade.cfg.sig` under `output` directory. If something fails during the build, you can run build again with verbose messages `make ci-prepare om5p-ac-v2-unlocker V=99`, fix the problem and create a [pull request](https://github.com/true-systems/om5p-ac-v2-unlocker/pulls) :-)
 
 Now copy the files to TFTP server directory `copy output/fwupgrade.cfg* /opt/tftp`.
 
